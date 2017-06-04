@@ -1,1 +1,1 @@
-DrBookings can be configured using a simple text file, that contains configuration information.
+Dr.Bookings can be configured using a simple text file, that contains configuration information.
