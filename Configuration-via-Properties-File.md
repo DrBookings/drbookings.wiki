@@ -1,0 +1,1 @@
+DrBookings can be configured using a simple text file, that contains configuration information.
