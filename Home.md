@@ -1,1 +1,1 @@
-Welcome to the drbookings wiki!
+[[Profit Calulcation|Profit-Calculation]]
