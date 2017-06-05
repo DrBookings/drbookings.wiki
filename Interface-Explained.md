@@ -11,6 +11,8 @@ A stacked bar chart that displays the performance per month. Per default, it is 
 
 ## Table
 
+![av earnings](pics/avearnings-column-01.png)
+
 ### Av.Earnings Column
 
 The 'Av.Earnings' column displays the average earnings of this day.
@@ -18,4 +20,3 @@ Depending on the settings, it shows a net- or a gross-earning.
 **The average is calculated for busy rooms only!**
 If two of four rooms are busy and one has an earning of 30€ for this day, the other has an earning of 10€, the column will display 20€.
 
-![av earnings](pics/avearnings-column-01.png)
