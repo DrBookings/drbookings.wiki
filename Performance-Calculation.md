@@ -1,0 +1,1 @@
+'Performance' describes the net-earnings compared to earnings that could be achieved by other usage, such as long-term renting.

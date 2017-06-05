@@ -1,8 +1,21 @@
 # Main View
-![main view](pics/mainview-01.png)
+![main view](pics/main-view-01.png)
 
-## Profit Overview
+## Performance Overview
 
-![profit overview](pics/profitview-01.png)
+![performance overview](pics/performance-view-01.png)
 
-The view is composed of one bar chart and a small info area on the right, that displays the total profit and profit per hour.
+![performance overview](pics/performance-view-02.png)
+
+A stacked bar chart that displays the performance per month. Per default, it is collapsed (first screenshot), but can be expanded by clicking on the chart area (second screenshot).
+
+## Table
+
+### Av.Earnings Column
+
+The 'Av.Earnings' column displays the average earnings of this day.
+Depending on the settings, it shows a net- or a gross-earning.
+**The average is calculated for busy rooms only!**
+If two of four rooms are busy and one has an earning of 30€ for this day, the other has an earning of 10€, the column will display 20€.
+
+![av earnings](pics/avearnings-column-01.png)
