@@ -1,6 +1,16 @@
 # Main View
 ![main view](pics/main-view-01.png)
 
+## Stats View
+
+![stats view](pics/stats-view-01.png)
+
+0. **Origin** the 'origin'/ source of the booking.
+0. **Number of Bookings** the number of bookings.
+0. **Number of Nights** the number of nights.
+0. **Nights%** 
+
+
 ## Performance Overview
 
 ![performance overview](pics/performance-view-01.png)
