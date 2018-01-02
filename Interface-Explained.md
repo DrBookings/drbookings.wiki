@@ -6,9 +6,11 @@
 ![stats view](pics/stats-view-01.png)
 
 0. **Origin** the 'origin'/ source of the booking.
-0. **Number of Bookings** the number of bookings.
-0. **Number of Nights** the number of nights.
-0. **Nights%** 
+0. **Number of All Bookings** the total number of bookings in that time period. This includes all bookings, no matter if payed already or not.
+0. **Number of Payed Bookings** the total number of payed bookings in that time period.
+0. **Number of All Nights** the total number of nights in that time period. This includes all nights, no matter if payed already or not.
+0. **Number of Payed Nights**
+0. **Nights %** 
 
 
 ## Performance Overview
