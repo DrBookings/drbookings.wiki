@@ -1,3 +1,5 @@
+[[FAQ|FAQ]]
+
 [[Terminology|Terminology]]
 
 [[Configuration via Properties File|Configuration-via-Properties-File]]
