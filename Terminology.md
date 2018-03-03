@@ -4,7 +4,7 @@
 * **Commissionable Amount** Gross income minus ceaning fees.
 * **Cleaning Fee** The amount a guest pays for cleaning.
 * **Cleaning Cost** The amount you pay for a cleaning.
-* **Payout** Depends, for *Airbnb* is equal to Gross Earnings. For *Booking*, its Gross Earnings minus Commissionable Amount.
+* **Payout**
 * **Earnings**
 * **Earnings Payout**
 * **Performance**
