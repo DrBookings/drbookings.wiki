@@ -1,4 +1,4 @@
-* **Origin** A source of bookings, E.g. _Booking.com_, *Airbnb* or simmilar.
+* **Origin** A source of bookings, E.g. _Booking.com_, *Airbnb* or simmilar. Also called *Channel*.
 * **Gross Earnings**
 * **Net Earnings**
 * **Commissionable Amount** Gross Earnings minus Cleaning Fees.
