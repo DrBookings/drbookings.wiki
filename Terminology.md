@@ -1,7 +1,7 @@
 | Term | Meaning |
 | ---- | ------ |
 | **Origin** | The origin/ source of a booking, e.g. *Booking.com*, *Airbnb* or similar. Also called *Channel*. 
-| **Gross Income** | The total amount a guest is paying to you. Note that the total amount the guest is paying, may be higher. Additional Service Fees may also apply for the guest (Airbnb).
+| **Gross Income** | The total amount a guest is paying to you. Note that the total amount the guest is paying may be higher. Additional Service Fees may also apply for the guest (Airbnb).
 | **Net Income** | Gross earnings minus service fees.
 | **Gross Earnings** | *n/a*
 | **Net Earnings** | Net income minus cleaning fees.
